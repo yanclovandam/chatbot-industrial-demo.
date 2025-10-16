@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Demo Chatbot Empresas Industriales · Subvenplus</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand">
+        <div class="brand-logo">S</div>
+        <div class="brand-text">
+          <div class="brand-title">Subvenplus</div>
+          <div class="brand-sub">Chatbots que convierten conversaciones en negocio</div>
+        </div>
+      </div>
+      <div class="hero-note">Demo interactiva · Industrias del Hábitat</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h1>Automatiza tu área comercial</h1>
+      <p>Captura y califica leads B2B 24/7. Envía catálogos, recoge requisitos técnicos y pasa oportunidades a ventas en minutos.</p>
+    </section>
+
+    <section class="areas" id="areas">
+      <button class="area-card" data-area="tapizados">
+        <div class="area-head">
+          <h3>Tapizados industriales</h3><div class="emoji">🛋️</div>
+        </div>
+        <p>Califica proyectos por volumen, tejido y destino (contract/hogar).</p>
+        <div class="hint">Probar demo →</div>
+      </button>
+
+      <button class="area-card" data-area="colchones">
+        <div class="area-head">
+          <h3>Colchones & Descanso</h3><div class="emoji">🛏️</div>
+        </div>
+        <p>Mayoristas/OEM, líneas, certificaciones y mercados destino.</p>
+        <div class="hint">Probar demo →</div>
+      </button>
+
+      <button class="area-card" data-area="mueble">
+        <div class="area-head">
+          <h3>Mueble & Carpintería</h3><div class="emoji">🪵</div>
+        </div>
+        <p>Tipologías, materiales, acabados, medidas y plazos.</p>
+        <div class="hint">Probar demo →</div>
+      </button>
+    </section>
+
+    <section class="integrations">
+      <div class="pill">WhatsApp Business</div>
+      <div class="pill">Web Widget</div>
+      <div class="pill">Email & CRM</div>
+    </section>
+
+    <section id="chat-section" class="chat hidden">
+      <div class="chat-header">
+        <button id="backBtn" class="back">← Volver</button>
+        <div class="chat-title">Demo · <span id="areaTitle">—</span></div>
+      </div>
+      <div id="chatWindow" class="chat-window"></div>
+      <div id="options" class="options"></div>
+      <div id="contactForm" class="contact hidden">
+        <label>Contacto (nombre)
+          <input id="cName" placeholder="Nombre y apellidos" />
+        </label>
+        <div class="grid-2">
+          <label>Email
+            <input id="cEmail" placeholder="empresa@correo.com" />
+          </label>
+          <label>Teléfono
+            <input id="cPhone" placeholder="+34 ..." />
+          </label>
+        </div>
+        <label>Notas
+          <textarea id="cNotes" rows="3" placeholder="Telas técnicas, ignífugo, medidas, planos, OEM, etc."></textarea>
+        </label>
+        <div class="actions">
+          <button id="btnCSV" class="primary">Descargar lead (CSV)</button>
+          <button id="btnCopy" class="secondary">Copiar resumen</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Subvenplus · Demo B2B • En producción: RGPD, DPA y RAG con documentos propios.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
